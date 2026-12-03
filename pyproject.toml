@@ -1,0 +1,23 @@
+[project]
+name = "npictl"
+version = "0.1.0"
+description = "NPI intake, stage gates and program controls (earned value, risk, labor forecast, long-lead materials) for data center fiber rollouts."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+npictl = "npictl.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["npictl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

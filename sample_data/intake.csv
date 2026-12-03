@@ -1,0 +1,6 @@
+request_id,product,site,delivery_model,requester,fiber_strands,racks,need_by,stage,requirements_validated,pilot_site,fai_passed,sop_id
+NPI-01,864-strand MPO trunk,Site-A (TX),self_perform,Network Eng,864,40,2027-05-01,release,y,Site-A (TX),y,SOP-114
+NPI-02,High-density patch panel v3,Site-B (IA),general_contractor,Network Eng,288,24,2027-04-15,first_article,y,Site-B (IA),,
+NPI-03,Rollable ribbon cable,Site-C (VA),design_build,Deployment,1728,60,2027-06-30,pilot,y,,,
+NPI-04,Pre-terminated rack harness,Site-D (NE),general_contractor,Deployment,144,,2027-03-01,requirements,,,,
+NPI-05,Outdoor duct bank kit,Site-A (TX),turnkey,Site Ops,0,12,2026-12-20,intake,,,,

@@ -1,0 +1,5 @@
+project_id,site,delivery_model,budget,start,finish,pct_complete,actual_cost
+P-TX-1,Site-A (TX),self_perform,4200000,2026-07-01,2027-03-31,58,2350000
+P-IA-1,Site-B (IA),general_contractor,6800000,2026-06-01,2027-05-31,40,3250000
+P-VA-1,Site-C (VA),design_build,9500000,2026-09-01,2027-08-31,18,1600000
+P-NE-1,Site-D (NE),general_contractor,3100000,2026-05-01,2027-01-31,66,2000000

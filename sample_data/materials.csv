@@ -1,0 +1,6 @@
+project_id,item,need_by,order_date,lead_time_days
+P-TX-1,MPO trunk 864f,2027-01-15,2026-10-01,70
+P-IA-1,Patch panel v3,2027-01-10,2026-11-20,60
+P-VA-1,Rollable ribbon 1728f,2027-02-01,,120
+P-NE-1,Rack harness kits,2027-03-15,,75
+P-NE-1,Splice trays,2027-04-30,,30

@@ -1,0 +1,7 @@
+risk_id,project_id,description,likelihood,impact,owner,mitigation,status
+R1,P-IA-1,Splice crew vendor losing techs to competing site,4,4,Vendor PM,Weekly headcount review; second vendor qualified,open
+R2,P-VA-1,Ribbon cable lead time extends past pilot date,4,5,Supply Chain,,open
+R3,P-TX-1,Duct bank permit delay,2,4,Site Ops,Permit expediter engaged,open
+R4,P-NE-1,Panel v3 first-article fails insertion-loss test,3,5,NPI TPM,,open
+R5,P-TX-1,Winter weather slows outdoor work,3,2,GC,Schedule indoor work Jan-Feb,open
+R6,P-IA-1,Change order backlog,2,3,Cost Eng,Weekly CO board,closed
